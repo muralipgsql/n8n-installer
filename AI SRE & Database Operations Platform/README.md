@@ -12,6 +12,9 @@ The initial deployment is designed as an **all-in-one management
 server** running on Ubuntu Server 24.04 LTS with Docker Compose.
 Production databases and infrastructure can remain on separate machines
 and connect to OPSORA over secured network connections.
+# OPSORA — AI SRE & Database Operations Platform
+
+![OPSORA All-in-One Architecture](./OPSORA%20All-in-One%20AI%20SRE%20Architecture.png)
 
 > **Deployment note:** An all-in-one server is a practical starting
 > point for a lab, proof of concept, or initial deployment. It is a
